@@ -68,10 +68,11 @@ Após a validação, um e-mail de confirmação é enviado para ativação da co
 graph TD;
     A[Criar conta no marketplace]-->B[Entrar no site];
     B-->C[Entrar no formulario de cadastro];
-    C-->D{Inserir informações};
+    C --> InfosInseridas[Inserir informações]
+    InfosInseridas-->D{Inserir informações};
     D-->|Caso informações esteja de acordo para o cadastro|E[Cadastro bem sucedido];
     D-->|Caso informações não esteja de acordo para o cadastro|G[Enviar aviso ao usuario de erro em alguma informação no formulario];
-    G-->|Tentar novamente|D;
+    G-->|Tentar novamente|InfosInseridas;
     E-->F[Logar];
 
     Logar[Logar]--> EntrarForm[Entrar no Formulario de login];
