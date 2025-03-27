@@ -18,27 +18,48 @@ O anunciante pode anunciar varios produtos, com varias porcentagem de participa�
 
 # Telas / Funcionalidades
 
-Uma tela principal, onde vai ter os outdoors de anuncios dos produtos, essa tela tem que ter uma sazonalidade para ser sempre justo com os anunciantes
+1. **Telas Principais**:
+   - Página inicial/marketplace
+   - Tela de login
+   - Tela de cadastro de usuário
 
-Tela de compra do produto
+2. **Telas de Produtos**:
+   - Detalhes do produto
+   - Lista de produtos do vendedor
+   - Formulário para cadastrar novo produto
+   - Formulário para editar produto existente
 
-Tela de pesquisa, para encontrar produtos por categoria, depois de dar o enter no search que vai ter na tela principal
+3. **Telas de Compra/Venda**:
+   - Carrinho de compras
+   - Finalização da compra
+   - Resultados de pesquisa
+   - Histórico de compras do cliente
+   - Histórico de vendas do vendedor
 
-Tela de compras historicas
+4. **Telas de Avaliação**:
+   - Cliente avalia o vendedor
+   - Vendedor avalia o cliente
+   - Avaliação da plataforma
 
-Tela de admin, para cadastros de categorias de produto
+5. **Telas de Perfil**:
+   - Perfil do usuário/cliente
+   - Perfil do vendedor
 
-Tela de perfil, para mudar o tipo de conta
+6. **Telas de Cancelamento**:
+   - Cliente cancela pedido
+   - Vendedor cancela pedido
 
-Se a conta for de vendedor uma tela para cadastro de produto
 
-Tela de todos os produtos cadastrados do usuario vendedor
+Todas as telas seguem o mesmo padrão visual e incluem:
+- Navbar responsivo
+- Footer com informações de copyright e links
+- Design responsivo usando Bootstrap
+- Ícones do Font Awesome
+- Fonte Roboto do Google Fonts
+- Cores e estilos consistentes definidos no arquivo CSS
 
-Tela de analise de vendas
+Você gostaria de detalhes específicos sobre alguma dessas telas ou precisa que eu crie alguma tela adicional?
 
-Tela de analises comerciais do vendedor
-
-Tela de mudança de conta
 
 Carrosel na tela inicial fixo (position absolute na direita) para os produtos que são confiaveis da nossa marca, uma media de venda boa e uma confiaça no produto (forma de recompensa para bons vendedores)
 
