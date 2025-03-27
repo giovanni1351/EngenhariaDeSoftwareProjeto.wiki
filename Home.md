@@ -50,20 +50,6 @@ O anunciante pode anunciar varios produtos, com varias porcentagem de participa�
    - Vendedor cancela pedido
 
 
-Todas as telas seguem o mesmo padrão visual e incluem:
-- Navbar responsivo
-- Footer com informações de copyright e links
-- Design responsivo usando Bootstrap
-- Ícones do Font Awesome
-- Fonte Roboto do Google Fonts
-- Cores e estilos consistentes definidos no arquivo CSS
-
-Você gostaria de detalhes específicos sobre alguma dessas telas ou precisa que eu crie alguma tela adicional?
-
-
-Carrosel na tela inicial fixo (position absolute na direita) para os produtos que são confiaveis da nossa marca, uma media de venda boa e uma confiaça no produto (forma de recompensa para bons vendedores)
-
-
 # Processo de cadastro
 O usuário deve informar os campos obrigatórios, como nome, CPF, e-mail e senha. 
 
