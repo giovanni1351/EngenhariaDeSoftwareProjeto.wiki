@@ -318,3 +318,13 @@ graph TD;
     F --> H[Fim]
 ```
 
+# Regras de Negócio
+
+# Histórias de Usuário
+
+# Requisitos Funcionais
+
+# Requisitos Não Funcionais
+
+# Telas
+
