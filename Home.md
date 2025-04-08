@@ -317,7 +317,39 @@ graph TD;
     G --> D
     F --> H[Fim]
 ```
+## Metodologia Ágil: 
 
+A metodologia ágil escolhida foi Scrum e Kanban, escolhemos essas metodologias por que com a divisão do trabalho em sprints e histórias de usuário podemos ter uma evolução contínua e organizada, evitando retrabalho e tendo o progresso documentado para que possamos reaproveitar em momentos futuros. Somando isso com quadro Kanban podemos também facilitar o monitoramento e controle do fluxo de trabalho. Dessa forma podemos evoluir de uma maneira mais efetiva, sistemática e organizada, priorizando o feedback contínuo do cliente, que é coletado e integrado ao longo do projeto, com o apoio de protótipos, garantindo que o produto final atenda às reais necessidades e expectativas.
+
+
+
+## Stakeholders do Sistema
+
+### 1. Compradores
+- **Impacto:** Nossa plataforma irá oferecer aos compradores uma grande variedade de produtos/serviços de tecnologia com segurança, interface intuitiva e avaliações confiáveis.
+
+### 2. Vendedores
+- **Impacto:** A plataforma proporcionará visibilidade e segurança para profissionais que oferecem produtos ou serviços tecnológicos, permitindo ampliar sua base de clientes e fortalecer sua presença digital.
+
+### 3. Anunciantes
+- **Impacto:** Através do nosso branding, a plataforma se tornará um ambiente estratégico para anúncios, oferecendo visibilidade qualificada para marcas interessadas no público-alvo do setor tecnológico.
+
+
+
+## Técnica de Coleta de Requisitos
+
+Para o TechSales, a técnica mais adequada para coleta de requisitos seria a combinação de Prototipação, questionário e Brainstorming.
+
+### Justificativa:
+
+1. **Prototipação:**
+   - Será útil para desenvolver protótipos visuais e também colher feedbacks sobre o desenvolvimento.
+
+2. **Questionários**
+   - Questionários direcionados para vendedores e compradores de plataformas semelhantes. Será útil para entender as necessidades de cada um, e também oferecer uma plataforma melhor para ambos.
+
+3. **Brainstorming**
+   - Reuniões com a equipe para organizar e propor ideias e soluções da plataforma.
 # Regras de Negócio
 
 # Histórias de Usuário
