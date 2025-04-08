@@ -439,4 +439,4 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RNF36:** O sistema deve processar pagamentos em menos de 10 segundos.
 
 # Telas
-![](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
+[Link para o Figma](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
