@@ -351,9 +351,6 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 3. **Brainstorming**
    - Reuniões com a equipe para organizar e propor ideias e soluções da plataforma.
 
-# Regras de Negócio
-
-
 # Requisitos Funcionais
 
 - **RF1:** O sistema deve permitir o cadastro de novos usuários.
@@ -474,7 +471,7 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
  - **HU32** Como usuário quero receber notificações sobre cancelamentos
 
 
-## Regras de Negócio
+# Regras de Negócio
 
 - RN01: Todo usuário inicialmente é registrado como comprador.
 - RN02: Todo usuario tem que se registrar com as seguintes informações:
