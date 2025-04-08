@@ -352,42 +352,41 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
    - Reuniões com a equipe para organizar e propor ideias e soluções da plataforma.
 # Regras de Negócio
 
-# Histórias de Usuário
-
- - **HU01** Como comprador quero poder me cadastrar na plataforma para fazer compras
- - **HU02** Como vendedor quero poder alterar meu tipo de conta para vender meus produtos
- - **HU03** Como usuário quero poder recuperar minha senha em caso de esquecimento
- - **HU04** Como usuário quero poder alterar minhas informações pessoais para deixa-las atualizadas
- - **HU05** Como usuário quero poder personalizar as configurações de notificação para deixa-las de minha preferência
- - **HU06** Como usuário quero receber notificações sobre novidades do site
- - **HU07** Como vendedor quero poder cadastrar meu portfólio, rede social e habilidades profissionais para atrair compradores
- - **HU08** Como vendedor quero poder cadastrar minhas informações bancárias para receber meu dinheiro
- - **HU09** Como comprador quero poder trocar mensagens com o vendedor para tirar dúvidas sobre o produto e negociar valores
- - **HU10** Como vendedor quero poder trocar mensagens com o comprador para tirar dúvidas sobre as regras de negócio do projeto
- - **HU11** Como comprador quero realizar o pagamento em duas etapas para garantir a entrega do produto
- - **HU12** Como vendedor quero receber meu dinheiro após a entrega do produto
- - **HU13** Como comprador quero receber um comprovante do meu pagamento para ter a garantia da minha transferência
- - **HU14** Como usuário quero cadastrar as minhas informações bancárias 
- - **HU15** Como comprador quero poder escolher diferentes formas de pagamento
- - **HU16** Como vendedor quero que meus produtos cadastrados sejam exibidos pelo sistema
- - **HU17** Como usuário quero poder navegar entre as páginas para descobrir os produtos
- - **HU18** Como vendedor quero acessar minhas vendas para administração
- - **HU19** Como usuário quero poder pesquisar por produtos para facilitar minha busca
- - **HU20** Como usuário quero poder adicionar produtos ao carrinho de compras para comprar futuramente
- - **HU21** Como comprador quero visualizar meu histórico de compras
- - **HU22** Como comprador quero poder visualizar mais detalhes sobre o produto para entender mais sobre o produto
- - **HU23** Como usuário quero poder filtrar produtos por categoria para facilitar minha busca
- - **HU24** Como usuário quero poder ver as avaliações dos produtos para identificar produtos com melhores avaliações
- - **HU25** Como usuário quero poder filtrar produtos no meu histórico de compras
- - **HU26** Como vendedor quero poder cadastrar meus produtos com detalhes e imagens para realizar vendas
- - **HU27** Como vendedor quero poder editar as informações de um produto cadastrado para manter as informações atualizadas
- - **HU28** Como vendedor quero poder deletar um produto cadastrado para manter meu catálogo limpo e atualizado
- - **HU29** Como comprador quero poder avaliar produtos já comprado para ajudar outros usuário
- - **HU30** Como comprador quero poder cancelar compras não finalizadas que não desejo comprar mais
- - **HU31** Como vendedor quero poder cancelar produtos não finalizadas que não desejo desenvolver mais
- - **HU32** Como usuário quero receber notificações sobre cancelamentos
 
 # Requisitos Funcionais
+
+- **RF1:** O sistema deve permitir o cadastro de novos usuários.
+- **RF2:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
+- **RF3:** O sistema deve permitir login de usuários cadastrados.
+- **RF4:** O sistema deve permitir a alteração de conta de comprador para vendedor.
+- **RF5:** O sistema deve oferecer suporte para recuperação de senha em caso de esquecimento.
+- **RF6:** O sistema deve permitir que o usuário atualize suas informações pessoais.
+- **RF7:** O sistema deve permitir que o usuário personalize as configurações de notificações.
+- **RF8:** O sistema deve permitir que o usuário navegue entre as páginas.
+- **RF9:** O sistema deve permitir que o vendedor adicione informações como portifólio, redes sociais, diplomas e conta bancária
+- **RF10:** O sistema deve garantir a comunicação entre usuário e comprador.
+- **RF11:** O sistema deve ser capaz de calcular a comissão por venda.
+- **RF12:** O sistema deve gerar comprovantes de pagamento.
+- **RF13:** O sistema deve permitir que o usuário cadastre as informações do cartão.
+- **RF14:** O sistema deve permitir que o usuário escolha diferentes formas de pagamento, exemplo: cartão de crédito, transferência bancária e PIX.
+- **RF15:** O sistema deve exibir os produtos cadastrados pelos vendedores.
+- **RF16:** O sistema deve permitir que o usuário pesquise produtos específicos.
+- **RF17:** O sistema deve permitir adicionar produtos ao carrinho de compras.
+- **RF18:** O sistema deve permitir que compradores visualizem detalhes dos produtos.
+- **RF19:** O sistema deve exibir os produtos em destaque.
+- **RF20:** O sistema deve permitir que o usuário filtre os produtos por categoria e avaliação.
+- **RF21:** O sistema deve exibir as avaliações.
+- **RF22:** O sistema deve exibir as compras realizadas pelo usuário.
+- **RF23:** O sistema deve permitir que o usuário filtre o produto do histórico de compras.
+- **RF24:** O sistema deve notificar as novidades do site, caso o cliente cadastre seu email no newsletter.
+- **RF25:** O sistema deve permitir que vendedores cadastrem produtos ex: nome, descrição, imagem, preço, categoria, detalhes adicionais e comissão da plataforma.
+- **RF26:** O sistema deve permitir o upload de imagens para os produtos.
+- **RF27:** O sistema deve permitir a edição e remoção de produtos cadastrados.
+- **RF28:** O sistema deve permitir avaliação do produto, vendedor e plataforma.
+- **RF29:** O sistema deve enviar dois formulários de avaliação, um imediamente após a compra do produto e outro 30 dias após a compra do produto, caso o comprador não tenha feito a avaliação
+- **RF30:** O sistema deve permitir solicitações de cancelamento por compradores ou vendedores.
+- **RF31:** O sistema deve processar reembolsos ou pagamentos conforme a origem do cancelamento.
+- **RF32:** O sistema deve notificar as partes envolvidas sobre o cancelamento.
 
 # Requisitos Não Funcionais
 
@@ -437,6 +436,41 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RNF34:** O sistema deve retornar uma pesquisa feita pelo usuário em 2 segundos.
 - **RNF35:** O sistema deve carregar a página do site em menos de 3 segundos.
 - **RNF36:** O sistema deve processar pagamentos em menos de 10 segundos.
+
+# Histórias de Usuário
+
+ - **HU01** Como comprador quero poder me cadastrar na plataforma para fazer compras
+ - **HU02** Como vendedor quero poder alterar meu tipo de conta para vender meus produtos
+ - **HU03** Como usuário quero poder recuperar minha senha em caso de esquecimento
+ - **HU04** Como usuário quero poder alterar minhas informações pessoais para deixa-las atualizadas
+ - **HU05** Como usuário quero poder personalizar as configurações de notificação para deixa-las de minha preferência
+ - **HU06** Como usuário quero receber notificações sobre novidades do site
+ - **HU07** Como vendedor quero poder cadastrar meu portfólio, rede social e habilidades profissionais para atrair compradores
+ - **HU08** Como vendedor quero poder cadastrar minhas informações bancárias para receber meu dinheiro
+ - **HU09** Como comprador quero poder trocar mensagens com o vendedor para tirar dúvidas sobre o produto e negociar valores
+ - **HU10** Como vendedor quero poder trocar mensagens com o comprador para tirar dúvidas sobre as regras de negócio do projeto
+ - **HU11** Como comprador quero realizar o pagamento em duas etapas para garantir a entrega do produto
+ - **HU12** Como vendedor quero receber meu dinheiro após a entrega do produto
+ - **HU13** Como comprador quero receber um comprovante do meu pagamento para ter a garantia da minha transferência
+ - **HU14** Como usuário quero cadastrar as minhas informações bancárias 
+ - **HU15** Como comprador quero poder escolher diferentes formas de pagamento
+ - **HU16** Como vendedor quero que meus produtos cadastrados sejam exibidos pelo sistema
+ - **HU17** Como usuário quero poder navegar entre as páginas para descobrir os produtos
+ - **HU18** Como vendedor quero acessar minhas vendas para administração
+ - **HU19** Como usuário quero poder pesquisar por produtos para facilitar minha busca
+ - **HU20** Como usuário quero poder adicionar produtos ao carrinho de compras para comprar futuramente
+ - **HU21** Como comprador quero visualizar meu histórico de compras
+ - **HU22** Como comprador quero poder visualizar mais detalhes sobre o produto para entender mais sobre o produto
+ - **HU23** Como usuário quero poder filtrar produtos por categoria para facilitar minha busca
+ - **HU24** Como usuário quero poder ver as avaliações dos produtos para identificar produtos com melhores avaliações
+ - **HU25** Como usuário quero poder filtrar produtos no meu histórico de compras
+ - **HU26** Como vendedor quero poder cadastrar meus produtos com detalhes e imagens para realizar vendas
+ - **HU27** Como vendedor quero poder editar as informações de um produto cadastrado para manter as informações atualizadas
+ - **HU28** Como vendedor quero poder deletar um produto cadastrado para manter meu catálogo limpo e atualizado
+ - **HU29** Como comprador quero poder avaliar produtos já comprado para ajudar outros usuário
+ - **HU30** Como comprador quero poder cancelar compras não finalizadas que não desejo comprar mais
+ - **HU31** Como vendedor quero poder cancelar produtos não finalizadas que não desejo desenvolver mais
+ - **HU32** Como usuário quero receber notificações sobre cancelamentos
 
 # Telas
 [Link para o Figma](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
