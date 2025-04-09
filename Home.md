@@ -354,7 +354,6 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 # Requisitos Funcionais
 
 - **RF1:** O sistema deve permitir o cadastro de novos usuários.
-- **RF2:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
 - **RF3:** O sistema deve permitir login de usuários cadastrados.
 - **RF4:** O sistema deve permitir a alteração de conta de comprador para vendedor.
 - **RF5:** O sistema deve oferecer suporte para recuperação de senha em caso de esquecimento.
@@ -382,7 +381,6 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RF27:** O sistema deve permitir a edição e remoção de produtos cadastrados.
 - **RF28:** O sistema deve permitir avaliação do produto, vendedor e plataforma.
 - **RF30:** O sistema deve permitir solicitações de cancelamento por compradores ou vendedores.
-- **RF31:** O sistema deve processar reembolsos ou pagamentos conforme a origem do cancelamento.
 - **RF32:** O sistema deve notificar as partes envolvidas sobre o cancelamento.
 
 # Requisitos Não Funcionais
@@ -403,7 +401,6 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RNF16:** O sistema deve ser capaz de enviar e-mails automaticamente para notificações, confirmações e comunicados relevantes aos usuários. 
 - **RNF17:** Os usuários serão identificados com email e senha. 
 - **RNF18:** O tempo de resposta para o cadastro de um usuário será de até 3 segundos. 
-- **RNF19:** O sistema deve permitir ao vendedor exportar seu histórico de vendas.
 - **RNF20:** O sistema deve fornecer retornos de ação para o usuário em casos:
     - Compra
     - Venda
@@ -419,15 +416,15 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RNF22:** O sistema deve possuir o calculo para a validação do CPF fornecido pelo usuário é válido.
 - **RNF23:** O sistema deve validar a existencia da conta bancaria do usuario vendedor.
 - **RNF24:** O sistema deve validar as informações do cartão de credito do comprador.
-- **RNF26:**  O sistema deve verificar a nova senha com a anterior para realizar a troca de senha.
+- **RNF26:** O sistema deve verificar a nova senha com a anterior para realizar a troca de senha.
 - **RNF27:** O sistema tem que conter sistema de aramazenamento de arquivos, para guardar os portifolios dos vendedores.
 - **RNF28:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
 - **RNF29:** O sistema deve verificar a data das entregas todos os dias para o envio dos formularios de avaliação.
 - **RNF31:** O sistema deve armazenar as avaliações e utilizar para algoritmos de recomendação.
-- **RNF33:** O sistema deve calcular juros para parcelamentos para certa quantidade de vezes.
 - **RNF34:** O sistema deve retornar uma pesquisa feita pelo usuário em 2 segundos.
 - **RNF35:** O sistema deve carregar a página do site em menos de 3 segundos.
 - **RNF36:** O sistema deve processar pagamentos em menos de 10 segundos.
+- **RNF37:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
 
 
 # Regras de Negócio
