@@ -343,45 +343,47 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 ## Justificativa:
 
 1. **Prototipação:**
-   - Será útil para desenvolver protótipos visuais e também colher feedbacks sobre o desenvolvimento.
+   - Será útil para desenvolver protótipos visuais, facilitando a validação de ideias com os futuros usuários e obter feedback rápido de stakeholders. Além de ajudar a identificar ajustes de usabilidade. 
 
-2. **Questionários**
-   - Questionários direcionados para vendedores e compradores de plataformas semelhantes. Será útil para entender as necessidades de cada um, e também oferecer uma plataforma melhor para ambos.
+2. **Questionários:**
+   - Os questionários serão divulgados em comunidades abertas de tecnologia, e usados para coletar feedbacks rápidos e em larga escala sobre as necessidades e desejos que usuários de outras plataformas possuem.
 
-3. **Brainstorming**
+
+3. **Brainstorming:**
    - Reuniões com a equipe para organizar e propor ideias e soluções da plataforma.
+
 
 # Requisitos Funcionais
 
-- **RF1:** O sistema deve permitir o cadastro de novos usuários.
-- **RF3:** O sistema deve permitir login de usuários cadastrados.
-- **RF4:** O sistema deve permitir a alteração de conta de comprador para vendedor.
-- **RF5:** O sistema deve oferecer suporte para recuperação de senha em caso de esquecimento.
-- **RF6:** O sistema deve permitir que o usuário atualize suas informações pessoais.
-- **RF7:** O sistema deve permitir que o usuário personalize as configurações de notificações.
-- **RF8:** O sistema deve permitir que o usuário navegue entre as páginas.
-- **RF9:** O sistema deve permitir que o vendedor adicione informações como portifólio, redes sociais, diplomas e conta bancária.
-- **RF10:** O sistema deve permitir que o comprador e o vendedor troquem mensagens através de um chat.
-- **RF11:** O sistema deve ser capaz de calcular a comissão por venda.
-- **RF12:** O sistema deve gerar comprovantes de pagamento.
-- **RF13:** O sistema deve permitir que o usuário cadastre as informações do cartão.
-- **RF14:** O sistema deve permitir que o usuário escolha diferentes formas de pagamento, exemplo: cartão de crédito, transferência bancária e PIX.
-- **RF15:** O sistema deve exibir os produtos cadastrados pelos vendedores.
-- **RF16:** O sistema deve permitir que o usuário pesquise produtos específicos.
-- **RF17:** O sistema deve permitir adicionar produtos ao carrinho de compras.
-- **RF18:** O sistema deve permitir que compradores visualizem detalhes dos produtos.
-- **RF19:** O sistema deve exibir os produtos em destaque.
-- **RF20:** O sistema deve permitir que o usuário filtre os produtos por categoria e avaliação.
-- **RF21:** O sistema deve exibir as avaliações.
-- **RF22:** O sistema deve exibir as compras realizadas pelo usuário.
-- **RF23:** O sistema deve permitir que o usuário filtre o produto do histórico de compras.
-- **RF24:** O sistema deve notificar as novidades do site, caso o cliente cadastre seu email no newsletter.
-- **RF25:** O sistema deve permitir que vendedores cadastrem produtos ex: nome, descrição, imagem, preço, categoria, detalhes adicionais e comissão da plataforma.
-- **RF26:** O sistema deve permitir o upload de imagens para os produtos.
-- **RF27:** O sistema deve permitir a edição e remoção de produtos cadastrados.
-- **RF28:** O sistema deve permitir avaliação do produto, vendedor e plataforma.
-- **RF30:** O sistema deve permitir solicitações de cancelamento por compradores ou vendedores.
-- **RF32:** O sistema deve notificar as partes envolvidas sobre o cancelamento.
+- **RF01:** O sistema deve permitir o cadastro de novos usuários.
+- **RF02:** O sistema deve permitir login de usuários cadastrados.
+- **RF03:** O sistema deve permitir a alteração de conta de comprador para vendedor.
+- **RF04:** O sistema deve oferecer suporte para recuperação de senha em caso de esquecimento.
+- **RF05:** O sistema deve permitir que o usuário atualize suas informações pessoais.
+- **RF06:** O sistema deve permitir que o usuário personalize as configurações de notificações.
+- **RF07:** O sistema deve permitir que o usuário navegue entre as páginas.
+- **RF08:** O sistema deve permitir que o vendedor adicione informações como portifólio, redes sociais, diplomas e conta bancária.
+- **RF09:** O sistema deve permitir que o comprador e o vendedor troquem mensagens através de um chat.
+- **RF10:** O sistema deve ser capaz de calcular a comissão por venda.
+- **RF11:** O sistema deve gerar comprovantes de pagamento.
+- **RF12:** O sistema deve permitir que o usuário cadastre as informações do cartão.
+- **RF13:** O sistema deve permitir que o usuário escolha diferentes formas de pagamento, exemplo: cartão de crédito, transferência bancária e PIX.
+- **RF14:** O sistema deve exibir os produtos cadastrados pelos vendedores.
+- **RF15:** O sistema deve permitir que o usuário pesquise produtos específicos.
+- **RF16:** O sistema deve permitir adicionar produtos ao carrinho de compras.
+- **RF17:** O sistema deve permitir que compradores visualizem detalhes dos produtos.
+- **RF18:** O sistema deve exibir os produtos em destaque.
+- **RF19:** O sistema deve permitir que o usuário filtre os produtos por categoria e avaliação.
+- **RF20:** O sistema deve exibir as avaliações.
+- **RF21:** O sistema deve exibir as compras realizadas pelo usuário.
+- **RF22:** O sistema deve permitir que o usuário filtre o produto do histórico de compras.
+- **RF23:** O sistema deve notificar as novidades do site, caso o cliente cadastre seu email no newsletter.
+- **RF24:** O sistema deve permitir que vendedores cadastrem produtos ex: nome, descrição, imagem, preço, categoria, detalhes adicionais e comissão da plataforma.
+- **RF25:** O sistema deve permitir o upload de imagens para os produtos.
+- **RF26:** O sistema deve permitir a edição e remoção de produtos cadastrados.
+- **RF27:** O sistema deve permitir avaliação do produto, vendedor e plataforma.
+- **RF28:** O sistema deve permitir solicitações de cancelamento por compradores ou vendedores.
+- **RF29:** O sistema deve notificar as partes envolvidas sobre o cancelamento.
 
 # Requisitos Não Funcionais
 
