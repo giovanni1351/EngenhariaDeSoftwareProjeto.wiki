@@ -16,40 +16,6 @@ O anunciante pode anunciar varios produtos, com varias porcentagem de participa�
 - Cadastro de Produto
 
 
-# Telas / Funcionalidades
-
-1. **Telas Principais**:
-   - Página inicial/marketplace
-   - Tela de login
-   - Tela de cadastro de usuário
-
-2. **Telas de Produtos**:
-   - Detalhes do produto
-   - Lista de produtos do vendedor
-   - Formulário para cadastrar novo produto
-   - Formulário para editar produto existente
-
-3. **Telas de Compra/Venda**:
-   - Carrinho de compras
-   - Finalização da compra
-   - Resultados de pesquisa
-   - Histórico de compras do cliente
-   - Histórico de vendas do vendedor
-
-4. **Telas de Avaliação**:
-   - Cliente avalia o vendedor
-   - Vendedor avalia o cliente
-   - Avaliação da plataforma
-
-5. **Telas de Perfil**:
-   - Perfil do usuário/cliente
-   - Perfil do vendedor
-
-6. **Telas de Cancelamento**:
-   - Cliente cancela pedido
-   - Vendedor cancela pedido
-
-
 # Processo de cadastro
 O usuário deve informar os campos obrigatórios, como nome, CPF, e-mail e senha. 
 
@@ -166,6 +132,8 @@ graph TD;
     
     subgraph Comprador["Comprador"]
         PagamentoInicial --> InicioDoDesenvolvimento[Vendedor ou Prestador de serviço começa o desenvolvimento da aplicação]
+        SolcitacaoPagamentoParte2 --> |Pagamento é realizado|EntregaProd[Produto é entrege para o consumidor]
+        SolcitacaoPagamentoParte2 -->|Pagamento não realizado| CancelamentoPorNaoPagamento[Inicio do processo de cancelamento]
     end
     
     subgraph Vendedor["Vendedor"]
@@ -174,19 +142,20 @@ graph TD;
     
     subgraph Sistema["Sistema"]
         FimDoDev --> SolcitacaoPagamentoParte2{Comprador é solicitado para o pagamento da segund parte do valor do produto}
+        Avaliacao-->|Não| VerificaDataCompra{Verifica 30 dias da compra}
+        VerificaDataCompra-->|Sim| EnviarAvaliação[Email enviado para Verificação para o usuario]
+        EnviarAvaliação --> Avaliacao
     end
     
-    subgraph ProcessoComprador["Ações do Comprador"]
-        SolcitacaoPagamentoParte2 --> |Pagamento é realizado|EntregaProd[Produto é entrege para o consumidor]
-        SolcitacaoPagamentoParte2 -->|Pagamento não realizado| CancelamentoPorNaoPagamento[Inicio do processo de cancelamento]
-    end
     
     subgraph Confirmacao["Confirmação e Fechamento"]
-        EntregaProd -->|Comprador confirma recebimento| PagamentoAoVendedor[Vendedor recebe o valor, apos confirmação]
-        PagamentoAoVendedor--> Avaliacao[Avaliação]
-        Avaliacao--> Fim[Fim]
+        EntregaProd -->|Comprador confirma recebimento do produto| PagamentoAoVendedor[Vendedor recebe o valor, apos confirmação]
+        PagamentoAoVendedor--> Avaliacao{Avaliação feita?}
+        Avaliacao-->|Sim| Fim[Fim]
+
         CancelamentoPorNaoPagamento --> Fim
     end
+
 ```
 
 
@@ -202,15 +171,22 @@ No processo de avaliação nós enviamos um formulário para o comprador, após 
 ```mermaid
 graph TD;
     subgraph Sistema["Sistema"]
-        A[1 Mês após o uso do projeto desenvolvido] --> B[Envio do formulário questionando sobre o Produto, Vendedor e Plataforma]
+        A[Envio do formulário questionando sobre o Produto, Vendedor e Plataforma] --> B{Comprador Respondeu?}
+        B --> |Não| F[Sistema aguarda 30 dias e reeenvia o formulário]
+        F --> G{Comprador Respondeu?}
+        
+        
     end
     
     subgraph Comprador["Comprador"]
-        B --> C[Dados obtidos]
+        B -->|Sim| C[Dados obtidos]
+        
     end
     
     subgraph Plataforma["Plataforma"]
         C --> D[Fim]
+        G -->|Sim| C
+        G -->|Não| D
     end
 ```
 
@@ -226,6 +202,9 @@ Caso o solicitante seja o próprio comprador então o valor pago da primeira par
    
 ```mermaid
 graph TD;
+    subgraph Cancelamento["Cancelamento"]
+    end
+
     subgraph Inicio["Qualquer Parte"]
         A[Início: Solicitação de Cancelamento] --> B{Vendedor quem solicitou?}
     end
@@ -234,7 +213,9 @@ graph TD;
         B --> |Sim| C[Notificação para o comprador]
         B --> |Não| D[Notificação para o vendedor]
     end
-    
+    subgraph Vendedor["Vendedor"]
+        Atrazo[Vendedor não entregou dentro do prazo] --> C
+    end
     subgraph Plataforma["Plataforma"]
         C --> E[O valor é extornado para o cliente]
         D --> F[Valor da metade inicial é pago ao vendedor]
@@ -317,6 +298,7 @@ graph TD;
     G --> D
     F --> H[Fim]
 ```
+
 # Metodologia Ágil: 
 
 A metodologia ágil escolhida foi uma combinação do Scrum e Kanban.
