@@ -417,8 +417,8 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 
 # Regras de Negócio
 
-- RN01: Todo usuário inicialmente é registrado como comprador.
-- RN02: Todo usuario tem que se registrar com as seguintes informações:
+- **RN01** : Todo usuário inicialmente é registrado como comprador.
+- **RN02** : Todo usuario tem que se registrar com as seguintes informações:
     - Nome Completo
     - CPF
     - Data de Nascimento
@@ -433,24 +433,24 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
     - Complemento (opcional)
     - Bairro
 
-- RN03: Para se tornar vendedor, o usuário deve fornecer informações técnicas, bancárias e portfólio.
-- RN04: Um mesmo usuário não pode comprar e avaliar seus próprios produtos.
-- RN05: O vendedor define a porcentagem de comissão para a plataforma valor minimo de 5%.
-- RN06: Produtos com maior porcentagem de comissão recebem maior destaque na plataforma (produtos em destaque).
-- RN07: Produtos com boa média de vendas e alta confiabilidade ganham espaço no painel de produtos confiaveis.
-- RN08: Todo pagamento é dividido em duas etapas (metade inicial, metade final).
-- RN09: O valor da primeira etapa será retida até a confirmação da segunda etapa.
-- RN10: A segunda metade só é solicitada após o vendedor finalizar o desenvolvimento/preparação.
-- RN11: O valor da comissão será descontada do valor final pago, após a confirmação da segunda etapa.
-- RN12: O valor é liberado para o vendedor somente após confirmação de entrega pelo comprador.
-- RN13: Se o vendedor solicitar cancelamento, o valor pago é estornado integralmente ao comprador.
-- RN14: Se o comprador solicitar cancelamento, o valor da primeira parcela é destinado ao vendedor como compensação com a taxa do produto.
-- RN15: Após a entrega do produto, não é possível realizar cancelamento.
-- RN16: O formulário de avaliação é enviado ao comprador 30 dias após a entrega, caso o produto ainda não tenha sido avaliado.
-- RN17: Apenas compradores que finalizaram a compra podem avaliar produtos e vendedores.
-- RN18: Avaliações são consideradas no algoritmo de destaque de produtos e vendedores.
-- RN19: Todos os produtos devem pertencer a pelo menos uma categoria.
-- RN20: O cadastro de produto deve conter os seguintes campos:
+- **RN03** : Para se tornar vendedor, o usuário deve fornecer informações técnicas, bancárias e portfólio.
+- **RN04** : Um mesmo usuário não pode comprar e avaliar seus próprios produtos.
+- **RN05** : O vendedor define a porcentagem de comissão para a plataforma valor minimo de 5%.
+- **RN06** : Produtos com maior porcentagem de comissão recebem maior destaque na plataforma (produtos em destaque).
+- **RN07** : Produtos com boa média de vendas e alta confiabilidade ganham espaço no painel de produtos confiaveis.
+- **RN08** : Todo pagamento é dividido em duas etapas (metade inicial, metade final).
+- **RN09** : O valor da primeira etapa será retida até a confirmação da segunda etapa.
+- **RN10** : A segunda metade só é solicitada após o vendedor finalizar o desenvolvimento/preparação.
+- **RN11** : O valor da comissão será descontada do valor final pago, após a confirmação da segunda etapa.
+- **RN12** : O valor é liberado para o vendedor somente após confirmação de entrega pelo comprador.
+- **RN13** : Se o vendedor solicitar cancelamento, o valor pago é estornado integralmente ao comprador.
+- **RN14** : Se o comprador solicitar cancelamento, o valor da primeira parcela é destinado ao vendedor como compensação com a taxa do produto.
+- **RN15** : Após a entrega do produto, não é possível realizar cancelamento.
+- **RN16** : O formulário de avaliação é enviado ao comprador 30 dias após a entrega, caso o produto ainda não tenha sido avaliado.
+- **RN17** : Apenas compradores que finalizaram a compra podem avaliar produtos e vendedores.
+- **RN18** : Avaliações são consideradas no algoritmo de destaque de produtos e vendedores.
+- **RN19** : Todos os produtos devem pertencer a pelo menos uma categoria.
+- **RN20** : O cadastro de produto deve conter os seguintes campos:
     - Nome do Produto/Serviço
     - Categoria
     - Subcategoria
@@ -467,43 +467,43 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
     - O que está incluído
     - O que não está incluído
     - Requisitos para o Comprador
-- RN21: Imagens de produtos devem seguir padrões definidos (dimensões, tamanho).
-- RN22: Descrições de produtos devem ter um mínimo de caracteres para garantir informações adequadas.
+- **RN21** : Imagens de produtos devem seguir padrões definidos (dimensões, tamanho).
+- **RN22** : Descrições de produtos devem ter um mínimo de caracteres para garantir informações adequadas.
 
 
 
 # Histórias de Usuário
 
- - **HU01** Como comprador quero poder me cadastrar na plataforma para fazer compras
- - **HU02** Como vendedor quero poder alterar meu tipo de conta para vender meus produtos
- - **HU03** Como usuário quero poder recuperar minha senha em caso de esquecimento
- - **HU04** Como usuário quero poder alterar minhas informações pessoais para deixa-las atualizadas
- - **HU05** Como usuário quero poder personalizar as configurações de notificação para deixa-las de minha preferência
- - **HU06** Como usuário quero receber notificações sobre novidades do site
- - **HU07** Como vendedor quero poder cadastrar meu portfólio, rede social e habilidades profissionais para atrair compradores
- - **HU08** Como vendedor quero poder cadastrar minhas informações bancárias para receber meu dinheiro
- - **HU09** Como comprador quero poder trocar mensagens com o vendedor para tirar dúvidas sobre o produto e negociar valores
- - **HU10** Como vendedor quero poder trocar mensagens com o comprador para tirar dúvidas sobre as regras de negócio do projeto
- - **HU11** Como comprador quero realizar o pagamento em duas etapas para garantir a entrega do produto
- - **HU12** Como vendedor quero receber meu dinheiro após a entrega do produto
- - **HU13** Como comprador quero receber um comprovante do meu pagamento para ter a garantia da minha transferência
- - **HU14** Como usuário quero cadastrar as minhas informações bancárias 
- - **HU15** Como comprador quero poder escolher diferentes formas de pagamento
- - **HU16** Como vendedor quero que meus produtos cadastrados sejam exibidos pelo sistema
- - **HU17** Como usuário quero poder navegar entre as páginas para descobrir os produtos
- - **HU18** Como vendedor quero acessar minhas vendas para administração
- - **HU19** Como usuário quero poder pesquisar por produtos para facilitar minha busca
- - **HU20** Como usuário quero poder adicionar produtos ao carrinho de compras para comprar futuramente
- - **HU21** Como comprador quero visualizar meu histórico de compras
- - **HU22** Como comprador quero poder visualizar mais detalhes sobre o produto para entender mais sobre o produto
- - **HU23** Como usuário quero poder filtrar produtos por categoria para facilitar minha busca
- - **HU24** Como usuário quero poder ver as avaliações dos produtos para identificar produtos com melhores avaliações
- - **HU25** Como usuário quero poder filtrar produtos no meu histórico de compras
- - **HU26** Como vendedor quero poder cadastrar meus produtos com detalhes e imagens para realizar vendas
- - **HU27** Como vendedor quero poder editar as informações de um produto cadastrado para manter as informações atualizadas
- - **HU28** Como vendedor quero poder deletar um produto cadastrado para manter meu catálogo limpo e atualizado
- - **HU29** Como comprador quero poder avaliar produtos já comprado para ajudar outros usuário
- - **HU30** Como comprador quero poder cancelar compras não finalizadas que não desejo comprar mais
- - **HU31** Como vendedor quero poder cancelar produtos não finalizadas que não desejo desenvolver mais
- - **HU32** Como usuário quero receber notificações sobre cancelamentos
+ - **HU01:** Como comprador quero poder me cadastrar na plataforma para fazer compras
+ - **HU02:** Como vendedor quero poder alterar meu tipo de conta para vender meus produtos
+ - **HU03:** Como usuário quero poder recuperar minha senha em caso de esquecimento
+ - **HU04:** Como usuário quero poder alterar minhas informações pessoais para deixa-las atualizadas
+ - **HU05:** Como usuário quero poder personalizar as configurações de notificação para deixa-las de minha preferência
+ - **HU06:** Como usuário quero receber notificações sobre novidades do site
+ - **HU07:** Como vendedor quero poder cadastrar meu portfólio, rede social e habilidades profissionais para atrair compradores
+ - **HU08:** Como vendedor quero poder cadastrar minhas informações bancárias para receber meu dinheiro
+ - **HU09:** Como comprador quero poder trocar mensagens com o vendedor para tirar dúvidas sobre o produto e negociar valores
+ - **HU10:** Como vendedor quero poder trocar mensagens com o comprador para tirar dúvidas sobre as regras de negócio do projeto
+ - **HU11:** Como comprador quero realizar o pagamento em duas etapas para garantir a entrega do produto
+ - **HU12:** Como vendedor quero receber meu dinheiro após a entrega do produto
+ - **HU13:** Como comprador quero receber um comprovante do meu pagamento para ter a garantia da minha transferência
+ - **HU14:** Como usuário quero cadastrar as minhas informações bancárias 
+ - **HU15:** Como comprador quero poder escolher diferentes formas de pagamento
+ - **HU16:** Como vendedor quero que meus produtos cadastrados sejam exibidos pelo sistema
+ - **HU17:** Como usuário quero poder navegar entre as páginas para descobrir os produtos
+ - **HU18:** Como vendedor quero acessar minhas vendas para administração
+ - **HU19:** Como usuário quero poder pesquisar por produtos para facilitar minha busca
+ - **HU20:** Como usuário quero poder adicionar produtos ao carrinho de compras para comprar futuramente
+ - **HU21:** Como comprador quero visualizar meu histórico de compras
+ - **HU22:** Como comprador quero poder visualizar mais detalhes sobre o produto para entender mais sobre o produto
+ - **HU23:** Como usuário quero poder filtrar produtos por categoria para facilitar minha busca
+ - **HU24:** Como usuário quero poder ver as avaliações dos produtos para identificar produtos com melhores avaliações
+ - **HU25:** Como usuário quero poder filtrar produtos no meu histórico de compras
+ - **HU26:** Como vendedor quero poder cadastrar meus produtos com detalhes e imagens para realizar vendas
+ - **HU27:** Como vendedor quero poder editar as informações de um produto cadastrado para manter as informações atualizadas
+ - **HU28:** Como vendedor quero poder deletar um produto cadastrado para manter meu catálogo limpo e atualizado
+ - **HU29:** Como comprador quero poder avaliar produtos já comprado para ajudar outros usuário
+ - **HU30:** Como comprador quero poder cancelar compras não finalizadas que não desejo comprar mais
+ - **HU31:** Como vendedor quero poder cancelar produtos não finalizadas que não desejo desenvolver mais
+ - **HU32:** Como usuário quero receber notificações sobre cancelamentos
 
