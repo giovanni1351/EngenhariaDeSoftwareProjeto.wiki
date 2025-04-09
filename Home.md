@@ -16,6 +16,10 @@ O anunciante pode anunciar varios produtos, com varias porcentagem de participa�
 - Cadastro de Produto
 
 
+# Telas
+[Link para o Figma](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
+
+
 # Processo de cadastro
 O usuário deve informar os campos obrigatórios, como nome, CPF, e-mail e senha. 
 
@@ -503,7 +507,3 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
  - **HU31** Como vendedor quero poder cancelar produtos não finalizadas que não desejo desenvolver mais
  - **HU32** Como usuário quero receber notificações sobre cancelamentos
 
-
-
-# Telas
-[Link para o Figma](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
