@@ -17,7 +17,7 @@ O anunciante pode anunciar varios produtos, com varias porcentagem de participa√
 
 
 # Telas
-[Link para o Figma](https://www.figma.com/design/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=0-1&t=MzKhJ5a3LGIZXGM9-1)
+[Link para o Figma](https://www.figma.com/proto/GuRgTCdNa190YvrwySZECE/TechSalePrototype?node-id=1-206&t=JLEv2V37cKdZ74rR-1)
 
 
 # Processo de cadastro
