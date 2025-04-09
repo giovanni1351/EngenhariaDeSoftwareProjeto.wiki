@@ -384,6 +384,7 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RF27:** O sistema deve permitir avaliação do produto, vendedor e plataforma.
 - **RF28:** O sistema deve permitir solicitações de cancelamento por compradores ou vendedores.
 - **RF29:** O sistema deve notificar as partes envolvidas sobre o cancelamento.
+- **RF30:** O sistema deve disparar e-mails automaticamente alertando os usuários sobre comunicados importantes.
 
 # Requisitos Não Funcionais
 
@@ -399,11 +400,10 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RNF10:** O sistema deve voltar ao ar em caso de falha em até 30 minutos.
 - **RNF11:** O sistema deve suportar até 100.000 usuários simultâneos.
 - **RNF12:** O sistema deve ser compatível com os principais navegadores (Chrome, Firefox, Safari, Edge).
-- **RNF13:** A interface deve ser responsiva e funcionar em dispositivos móveis e desktop.
-- **RNF14:** O sistema deve ser capaz de enviar e-mails automaticamente para notificações, confirmações e comunicados relevantes aos usuários. 
-- **RNF15:** Os usuários serão identificados com email e senha. 
-- **RNF16:** O tempo de resposta para o cadastro de um usuário será de até 3 segundos. 
-- **RNF17:** O sistema deve fornecer retornos de ação para o usuário em casos:
+- **RNF13:** A interface deve ser responsiva e funcionar em dispositivos móveis e desktop. 
+- **RNF14:** Os usuários serão identificados com email e senha. 
+- **RNF15:** O tempo de resposta para o cadastro de um usuário será de até 3 segundos. 
+- **RNF16:** O sistema deve fornecer retornos de ação para o usuário em casos:
     - Compra
     - Venda
     - Produto adicionado ou removido no carrinho
@@ -414,19 +414,19 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
     - Cancelamento
     - Pagamento
     - Cadastro, Login ou Logout realizado
-- **RNF18:** O sistema deve notificar o comprador sobre uma venda em até 5 segundos após a confirmação da compra.
-- **RNF19:** O sistema deve possuir o calculo para a validação do CPF fornecido pelo usuário é válido.
-- **RNF20:** O sistema deve validar a existencia da conta bancaria do usuario vendedor.
-- **RNF21:** O sistema deve validar as informações do cartão de credito do comprador.
-- **RNF22:** O sistema deve verificar a nova senha com a anterior para realizar a troca de senha.
-- **RNF23:** O sistema tem que conter sistema de aramazenamento de arquivos, para guardar os portifolios dos vendedores.
-- **RNF24:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
-- **RNF25:** O sistema deve verificar a data das entregas todos os dias para o envio dos formularios de avaliação.
-- **RNF26:** O sistema deve armazenar as avaliações e utilizar para algoritmos de recomendação.
-- **RNF27:** O sistema deve retornar uma pesquisa feita pelo usuário em 2 segundos.
-- **RNF28:** O sistema deve carregar a página do site em menos de 3 segundos.
-- **RNF29:** O sistema deve processar pagamentos em menos de 10 segundos.
-- **RNF30:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
+- **RNF17:** O sistema deve notificar o comprador sobre uma venda em até 5 segundos após a confirmação da compra.
+- **RNF18:** O sistema deve possuir o calculo para a validação do CPF fornecido pelo usuário é válido.
+- **RNF19:** O sistema deve validar a existencia da conta bancaria do usuario vendedor.
+- **RNF20:** O sistema deve validar as informações do cartão de credito do comprador.
+- **RNF21:** O sistema deve verificar a nova senha com a anterior para realizar a troca de senha.
+- **RNF22:** O sistema tem que conter sistema de aramazenamento de arquivos, para guardar os portifolios dos vendedores.
+- **RNF23:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
+- **RNF24:** O sistema deve verificar a data das entregas todos os dias para o envio dos formularios de avaliação.
+- **RNF25:** O sistema deve armazenar as avaliações e utilizar para algoritmos de recomendação.
+- **RNF26:** O sistema deve retornar uma pesquisa feita pelo usuário em 2 segundos.
+- **RNF27:** O sistema deve carregar a página do site em menos de 3 segundos.
+- **RNF28:** O sistema deve processar pagamentos em menos de 10 segundos.
+- **RNF29:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
 
 
 # Regras de Negócio
