@@ -486,7 +486,7 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
  - **HU10:** Como vendedor quero poder trocar mensagens com o comprador para tirar dúvidas sobre as regras de negócio do projeto.
  - **HU11:** Como vendedor quero receber meu dinheiro após a entrega do produto.
  - **HU12:** Como comprador quero receber um comprovante do meu pagamento para ter a garantia da minha transferência.
- - **HU13:** Como usuário quero cadastrar as minhas informações bancárias .
+ - **HU13:** Como usuário quero cadastrar as minhas informações bancárias.
  - **HU14:** Como comprador quero poder escolher diferentes formas de pagamento.
  - **HU15:** Como vendedor quero que meus produtos cadastrados sejam exibidos pelo sistema.
  - **HU16:** Como usuário quero poder navegar entre as páginas para descobrir os produtos.
