@@ -484,8 +484,6 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
     - Requisitos para o Comprador
 - RN21: Imagens de produtos devem seguir padrões definidos (dimensões, tamanho).
 - RN22: Descrições de produtos devem ter um mínimo de caracteres para garantir informações adequadas.
-- RN23: O vendedor dispõe de um prazo adicional de 7 (sete) dias corridos, após o término do prazo de entrega estipulado no cadastro do produto, para efetuar a entrega.
-- RN24: Caso o produto não seja entregue dentro do prazo estabelecido (incluindo o prazo adicional de 7 dias corridos), o valor pago será integralmente reembolsado ao comprador. Adicionalmente, o vendedor será penalizado com uma redução em sua avaliação geral e a taxa de comissão devida à plataforma será majorada na venda subsequente.
 
 
 
