@@ -317,9 +317,6 @@ Somando isso com o quadro Kanban podemos facilitar o monitoramento dos avanços 
 ## 2. Vendedores
 - **Impacto:** A plataforma proporcionará visibilidade e segurança para profissionais que oferecem produtos ou serviços tecnológicos, permitindo ampliar sua base de clientes e fortalecer sua presença digital.
 
-## 3. Anunciantes
-- **Impacto:** Através do nosso branding, a plataforma se tornará um ambiente estratégico para anúncios, oferecendo visibilidade qualificada para marcas interessadas no público-alvo do setor tecnológico.
-
 
 
 # Técnica de Coleta de Requisitos
