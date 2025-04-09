@@ -361,8 +361,8 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 - **RF6:** O sistema deve permitir que o usuário atualize suas informações pessoais.
 - **RF7:** O sistema deve permitir que o usuário personalize as configurações de notificações.
 - **RF8:** O sistema deve permitir que o usuário navegue entre as páginas.
-- **RF9:** O sistema deve permitir que o vendedor adicione informações como portifólio, redes sociais, diplomas e conta bancária
-- **RF10:** O sistema deve garantir a comunicação entre usuário e comprador.
+- **RF9:** O sistema deve permitir que o vendedor adicione informações como portifólio, redes sociais, diplomas e conta bancária.
+- **RF10:** O sistema deve permitir que o comprador e o vendedor troquem mensagens através de um chat.
 - **RF11:** O sistema deve ser capaz de calcular a comissão por venda.
 - **RF12:** O sistema deve gerar comprovantes de pagamento.
 - **RF13:** O sistema deve permitir que o usuário cadastre as informações do cartão.
