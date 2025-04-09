@@ -319,9 +319,9 @@ graph TD;
 ```
 # Metodologia Ágil: 
 
-A metodologia ágil escolhida foi Scrum e Kanban, escolhemos essas metodologias por que com a divisão do trabalho em sprints e histórias de usuário podemos ter uma evolução contínua e organizada, evitando retrabalho e tendo o progresso documentado para que possamos reaproveitar em momentos futuros. Somando isso com quadro Kanban podemos também facilitar o monitoramento e controle do fluxo de trabalho. Dessa forma podemos evoluir de uma maneira mais efetiva, sistemática e organizada, priorizando o feedback contínuo do cliente, que é coletado e integrado ao longo do projeto, com o apoio de protótipos, garantindo que o produto final atenda às reais necessidades e expectativas.
-
-
+A metodologia ágil escolhida foi uma combinação do Scrum e Kanban.
+Escolhemos essas metodologias por que com o trabalho dividido em sprints e histórias de usuário e recebendo feedbacks constantes do cliente sobre o nosso projeto, com o apoio de protótipos, nós podemos ter uma evolução constante e incremental, evitando retrabalho e documentando nosso progresso para que possamos reaproveitar em momentos futuros, garantindo que o resultado final atenda as todas necessidades e expectativas.
+Somando isso com o quadro Kanban podemos facilitar o monitoramento dos avanços da equipe e controle do fluxo de trabalho. Assim nossa evolução, além de mais efetiva, será também mais organizada.
 
 # Stakeholders do Sistema
 
