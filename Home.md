@@ -317,6 +317,10 @@ Somando isso com o quadro Kanban podemos facilitar o monitoramento dos avanços 
 ## 2. Vendedores
 - **Impacto:** A plataforma proporcionará visibilidade e segurança para profissionais que oferecem produtos ou serviços tecnológicos, permitindo ampliar sua base de clientes e fortalecer sua presença digital.
 
+## 3. Pagamento
+
+- **Impacto** A presença de um stakeholder de pagamento impacta diretamente a segurança, usabilidade e viabilidade financeira do sistema, garantindo transações confiáveis e conformidade com normas. Sem ele, o risco de falhas operacionais e legais aumenta significativamente.
+
 
 
 # Técnica de Coleta de Requisitos
