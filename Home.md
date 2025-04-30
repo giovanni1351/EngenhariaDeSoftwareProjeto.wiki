@@ -678,6 +678,8 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 |Pós Condição| Histórico de vendas exibido para o vendedor.|
 |Fluxo Principal|1. Vendedor acessa a área de histórico de vendas, clicando em "Minhas vendas". <br> 2. Sistema exibe lista de vendas realizadas|
 
+# Diagrama de Classe de Dominio
+
 ```mermaid
 classDiagram
     class Comprador {
