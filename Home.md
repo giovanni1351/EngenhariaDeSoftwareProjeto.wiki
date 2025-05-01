@@ -561,9 +561,8 @@ Para o TechSales, a técnica mais adequada para coleta de requisitos seria a com
 |Pré Condição|1. Comprador deve estar logado. <br> 2. O produto deve estar cadastrado na plataforma |
 |Pós Condição|1. Produto adicionado ao histórico de compras do comprador<br>2. Produto adicionado ao historico de venda do vendedor <br> 3. Produto entregue.|
 |Fluxo Principal|1. Comprador acessa a pagina do produto. <br> 2. Comprador clica no botão de "Comprar Agora" <br>3. Sistema adiciona o produto no carrinho <br>4. Sistema inicia o processo de pagamento <br> 5. Comprador insere as informações de pagamento <br> 6. Sistema verifica a integridade dos dados <br> 7. Gateway de pagamento realiza a transação <br>8 Sistema guarda o valor até a finalização da entrega<br>9. Comprador realiza a primeira etapa de pagamento <br> 10. Comprador Inicia chat com o vendedor <br> 11. Comprador paga a segunda etapa apos entrega do produto <br> 12. Gateway de pagamento realiza a transação<br> 13. Sistema remove o produto do carrinho|
-|Fluxo Alternativo 1|1. Comprador acessa o carrinho <br> 2. Comprador clica em "Prossegir para o Pagamento"<br> 3. Segue fluxo pincipal a partir do item 4|
+|Fluxo Alternativo 1|1. Comprador acessa o carrinho <br> 2. Comprador clica em "Prossegir para o Pagamento"<br> 3. Segue fluxo pincipal a partir do item 5|
 |Fluxo Alternativo 2|1. Comprador inicial chat com o vendedor <br>2. Inicial o fluxo principal a partir do item 3|
-|Fluxo Alternativo 3|1. Comprador acessa a tela do carrinho <br>2. Comprador seleciona os produtos que deseja comprar <br> 3. Comprador confirma a compra dos produtos<br> 4. Inicia o fluxo principal a partir do item 5|
 |Fluxo de Exceção 1| 1. Comprador Cancela a compra <br> 2. Inicia processo de cancelamento|
 |Fluxo de Exceção 2| 1. Vendedor cancela a venda <br>  2. Iniciar processo de cancelamento|
 |Fluxo de Exceção 3| 1. Vendedor não entrega produto a tempo <br> 2. Inicia processo de cancelamento|
