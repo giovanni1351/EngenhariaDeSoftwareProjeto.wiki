@@ -781,3 +781,277 @@ Representa as transações financeiras realizadas na plataforma. Cada pedido pod
 ## Avaliação
 Representa as avaliações feitas pelos compradores sobre os produtos adquiridos. As avaliações incluem nota e comentário, e são utilizadas para ranquear produtos e vendedores na plataforma. Um comprador não pode avaliar seus próprios produtos.
 
+
+# Objetivo do Documento:
+
+Este projeto tem como objetivo principal definir e documentar a arquitetura de software de um sistema, por meio da escolha e justificativa de padrões arquiteturais adequados à sua proposta. Busca-se organizar de forma estruturada os componentes do sistema, identificando suas camadas, serviços e relacionamentos, a fim de garantir uma arquitetura coesa, escalável e de fácil manutenção. Além disso, o documento visa detalhar os requisitos não funcionais que influenciaram as decisões arquiteturais, como desempenho, segurança, manutenibilidade e interoperabilidade, assegurando que a solução atenda às necessidades técnicas e de negócio de forma eficiente.
+
+
+# Escolha de Padrões Arquiteturais:
+
+A arquitetura escolhida foi Arquitetura em Camadas (3 camdadas), sendo elas apresentação, lógica de negócio e acesso a dados. Essa estrutura facilita a organização do sistema, separando responsabilidades e promovendo um desenvolvimento mais limpo e sustentável. 
+Entre as principais vantagens dessa abordagem estão: facilidade de manutenção, possibilidade de substituir ou atualizar uma camada sem afetar as demais, desenvolvimento paralelo entre equipes e maior organização do código.
+
+
+# Projeto de Arquitetura:
+
+Descrição das camadas e seus componentes:
+
+- Camada de Apresentação:
+Responsável pela interação com o usuário, tratando a entrada e a saída de dados. Engloba interfaces gráficas (como páginas web ou aplicativos móveis), sendo encarregada de exibir informações e capturar ações do usuário, como cliques e preenchimento de formulários.
+
+- Camada de Lógica de Negócio:
+Tem como função processar as regras de negócio da aplicação. É responsável por decisões como validar dados, verificar se um usuário já existe antes do cadastro. Atua como intermediária entre a apresentação e os dados, centralizando a lógica da aplicação.
+
+- Camada de Acesso a Dados:
+Gerencia a comunicação com o banco de dados ou outros sistemas de armazenamento. Executa operações como SELECT, INSERT, UPDATE e DELETE. Sua principal responsabilidade é abstrair o acesso aos dados, permitindo que a lógica de negócio não dependa diretamente da forma como os dados são armazenados ou recuperados.
+
+
+Camada de Apresentação: (Olhar nossas interfaces)
+Tela de Cadastro
+Tela de Login
+Tela do Carrinho
+Tela de Pagamento(sera que podemos juntar carrinho com pagamento?)
+Tela Historico de Compras
+Tela Listagem de Produtos (exibir os produtos)
+Tela de Mudança de Conta
+Tela de Minhas Vendas
+Tela de Perfil do Usuário
+Tela de Recuperação de senha
+Tela de Cadastro de Produto
+Tela de Produtos Cadastrados
+Tela de Mensagens
+Tela de Avaliação
+Tela de Canceleamento
+
+
+Camada de Lógica de Negócio:(Podemos olhar as nossas  regras de negocio)
+Validação de login e senha
+Regras de cadastro de produtos
+Cálculo de preço e frete
+Regras de faturamento e cancelamento
+Verificação de permissões na mudança de conta
+Registro e exibição de avaliações
+
+
+Camada de Acesso a Dados:
+Tabela de Usuários
+Tabela de Produtos
+Tabela de Pedidos
+Tabela de Avaliações
+Tabela de Transações
+
+
+# Ilustração geral
+```mermaid
+flowchart TD
+    %% Camada de Apresentação
+    subgraph Apresentação
+        A1[Tela de Login/Cadastro]
+        A2[Tela de Cadastro de Produto]
+        A3[Tela de Listagem de Produtos]
+        A4[Tela de Carrinho e Pagamento]
+        A5[Tela de Avaliação]
+        A6[Tela de Perfil do Usuário]
+    end
+
+    %% Camada de Lógica de Negócio
+    subgraph "Lógica de Negócio"
+        B1[Validação de login e senha]
+        B2[Regras de cadastro de produtos]
+        B3[Cálculo de preço e frete]
+        B4[Regras de faturamento e cancelamento]
+        B5[Verificação de permissões na mudança de conta]
+        B6[Registro e exibição de avaliações]
+    end
+
+    %% Camada de Acesso a Dados
+    subgraph "Acesso a Dados"
+        C1[(Usuários)]
+        C2[(Produtos)]
+        C3[(Pedidos)]
+        C4[(Avaliações)]
+        C5[(Transações)]
+    end
+
+    %% Conexões entre Apresentação e Lógica de Negócio
+    A1 --> B1
+    A1 --> B5
+    A2 --> B2
+    A3 --> B3
+    A4 --> B3
+    A4 --> B4
+    A5 --> B6
+    A6 --> B1
+    A6 --> B5
+
+    %% Conexões entre Lógica de Negócio e Acesso a Dados
+    B1 --> C1
+    B2 --> C2
+    B3 --> C2
+    B3 --> C3
+    B4 --> C3
+    B4 --> C5
+    B5 --> C1
+    B6 --> C4
+
+    %% Estilo das camadas
+    classDef apresentacao fill:#ffcccc,stroke:#333,stroke-width:2px;
+    classDef negocio fill:#cce5ff,stroke:#333,stroke-width:2px;
+    classDef dados fill:#ccffcc,stroke:#333,stroke-width:2px;
+
+    class A1,A2,A3,A4,A5,A6 apresentacao;
+    class B1,B2,B3,B4,B5,B6 negocio;
+    class C1,C2,C3,C4,C5 dados;
+```
+
+
+# Requisitos Não Funcionais
+
+- **RNF01:** O sistema será desenvolvido com a linguagem de programação Python.
+- **RNF02:** Os dados serão armazenados em um banco de dados relacional SQL Server.
+- **RNF03:** O sistema deverá atender às normas da LGPD.
+- **RNF04:** O sistema deve realizar backup diariamente dos dados.
+- **RNF05:** O sistema deve ser implantado em um ambiente de computação em Nuvem.
+- **RNF06:** As informações serão criptografadas.
+- **RNF07:** O sistema deve utilizar a ferramenta Docker.
+- **RNF08:** O sistema deve ser compatível com os principais navegadores (Chrome, Firefox, Safari, Edge).
+- **RNF09:** A interface deve ser responsiva e funcionar em dispositivos móveis e desktop. 
+- **RNF10:** O tempo de resposta para o cadastro de um usuário será de até 3 segundos. 
+- **RNF11:** O sistema deve possuir o calculo para a validação do CPF fornecido pelo usuário é válido.
+- **RNF12:** O sistema deve validar a existencia da conta bancaria do usuario vendedor.
+- **RNF13:** O sistema deve validar as informações do cartão de credito do comprador.
+- **RNF14:** O sistema deve verificar a nova senha com a anterior para realizar a troca de senha.
+- **RNF15:** O sistema tem que conter sistema de aramazenamento de arquivos, para guardar os portifolios dos vendedores.
+- **RNF16:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
+- **RNF17:** O sistema deve verificar a data das entregas todos os dias para o envio dos formularios de avaliação.
+- **RNF18:** O sistema deve armazenar as avaliações e utilizar para algoritmos de recomendação.
+- **RNF19:** O sistema deve validar o formato do e-mail, autenticidade do documento e segurança da senha.
+- **RNF20:** O sistema deve retornar uma pesquisa feita pelo usuário em 2 segundos.
+- **RNF21:** O sistema deve carregar a página do site em menos de 3 segundos.
+- **RNF22:** O sistema deve processar pagamentos em menos de 10 segundos.
+- **RNF23:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
+- **RNF24:** O sistema deve notificar o comprador sobre uma venda em até 5 segundos após a confirmação da compra.
+- **RNF25:** O sistema deve voltar ao ar em caso de falha em até 30 minutos.
+
+
+# Ilustração Detalhada
+
+```mermaid
+flowchart LR
+    %% Camada de Apresentação
+    subgraph Apresentação
+        A1[Tela de Login/Cadastro]
+        A2[Tela de Recuperação de Conta]
+        A6[Tela de Perfil do Usuário]
+        A9[Tela de Mudança de Conta]
+        A3[Tela de Listagem de Produtos]
+        A8[Tela do Produto]
+        A2A[Tela de Cadastro de Produto]
+        A4[Tela de Carrinho e Pagamento]
+        A5[Tela de Avaliação]
+        A7[Tela de Histórico de Compras]
+        A10[Tela de Gerenciamento de Vendas]
+        A12[Tela do Chat]
+        A13[Tela de Cancelamento do Vendedor]
+        A14[Tela de Cancelamento do Cliente]
+        A15[Tela de Avaliação do Vendedor]
+    end
+
+    %% Camada de Lógica de Negócio
+    subgraph "Lógica de Negócio"
+        B1[Validação de Login e Senha]
+        B11[Recuperação de Conta]
+        B4[Cálculo de Preço e Pagamento]
+        B6[Gerenciamento de Perfil do Usuário]
+        B9[Verificação de Permissões de Mudança de Conta]
+        B2[Regras de Cadastro de Produto]
+        B3[Cálculo e Exibição de Produtos]
+        B5[Registro e Exibição de Avaliações]
+        B7[Consulta ao Histórico de Compras]
+        B8[Exibição de Detalhes do Produto]
+        B10[Gerenciamento de Vendas]
+        B12[Controle do Chat]
+        B13[Processo de Cancelamento pelo Vendedor]
+        B14[Processo de Cancelamento pelo Cliente]
+        B15[Registro de Avaliação do Vendedor]
+    end
+
+    %% Camada de Acesso a Dados
+    subgraph "Acesso a Dados"
+        C1[(Comprador)]
+        C2[(Vendedor)]
+        C3[(Produto)]
+        C4[(Carrinho)]
+        C5[(Pedido)]
+        C6[(Pagamento)]
+        C7[(Avaliação)]
+    end
+
+    %% Conexões entre Apresentação e Lógica de Negócio
+    A2 --> B11
+    A1 --> B1
+    A6 --> B6
+    A9 --> B9
+    A3 --> B3
+    A8 --> B8
+    A2A --> B2
+    A4 --> B4
+    A5 --> B5
+    A7 --> B7
+    A10 --> B10
+    A12 --> B12
+    A13 --> B13
+    A14 --> B14
+    A15 --> B15
+
+    %% Conexões entre Lógica de Negócio e Acesso a Dados
+    B1 --> C1
+    B1 --> C2
+
+    B11 --> C1
+
+    B6 --> C1
+
+    B9 --> C1
+    B9 --> C2
+
+    B2 --> C2
+    B2 --> C3
+
+    B3 --> C3
+
+    B4 --> C4
+    B4 --> C5
+    B4 --> C6
+
+    B5 --> C1
+    B5 --> C7
+
+    B7 --> C5
+
+    B8 --> C3
+
+    B10 --> C2
+    B10 --> C3
+    B10 --> C5
+
+    B12 --> C6
+
+    B13 --> C5
+    B13 --> C2
+
+    B14 --> C5
+    B14 --> C1
+
+    B15 --> C7
+
+    %% Estilo das camadas
+    classDef apresentacao fill:#ffcccc,stroke:#333,stroke-width:2px;
+    classDef negocio fill:#cce5ff,stroke:#333,stroke-width:2px;
+    classDef dados fill:#ccffcc,stroke:#333,stroke-width:2px;
+
+    class A1,A2,A6,A9,A3,A8,A2A,A4,A5,A7,A10,A12,A13,A14,A15 apresentacao;
+    class B1,B11,B6,B9,B2,B3,B4,B5,B7,B8,B10,B12,B13,B14,B15 negocio;
+    class C1,C2,C3,C4,C5,C6,C7 dados;
+```
