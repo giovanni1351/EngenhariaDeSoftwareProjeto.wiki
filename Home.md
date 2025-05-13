@@ -933,7 +933,9 @@ flowchart TD
 - **RNF23:** O sistema deve atualizar as informações diretamento no banco de dados em menos de 2 segundos.
 - **RNF24:** O sistema deve notificar o comprador sobre uma venda em até 5 segundos após a confirmação da compra.
 - **RNF25:** O sistema deve voltar ao ar em caso de falha em até 30 minutos.
-
+- **RNF26:** O sistema deve utilizar arquitetura cliente servidor
+- **RNF27:** O sistema deve utilizar arquitetura MVC
+- **RNF28:** O sistema deve utilizar arquitetura 3 camadas
 
 # Ilustração Detalhada
 
