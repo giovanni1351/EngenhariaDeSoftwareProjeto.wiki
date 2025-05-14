@@ -857,7 +857,7 @@ flowchart TD
     end
 
     %% Camada de Lógica de Negócio
-    subgraph "Lógica de Negócio" (Model
+    subgraph "Lógica de Negócio"
         B1[Validação de login e senha]
         B2[Regras de cadastro de produtos]
         B3[Cálculo de preço e frete]
