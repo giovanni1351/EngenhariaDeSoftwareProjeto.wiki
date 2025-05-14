@@ -875,20 +875,13 @@ flowchart TD
 ## Camada de Apresentação:
 
 - Tela de Cadastro  
-- Tela de Login  
+- Tela de Login
+- Tela de Perfil do Usuário
+- Tela de Cadastro de Produto
+- Tela Listagem de Produtos
 - Tela do Carrinho  
-- Tela de Pagamento (será que podemos juntar carrinho com pagamento?)  
-- Tela Histórico de Compras  
-- Tela Listagem de Produtos (exibir os produtos)  
-- Tela de Mudança de Conta  
-- Tela de Minhas Vendas  
-- Tela de Perfil do Usuário  
-- Tela de Recuperação de Senha  
-- Tela de Cadastro de Produto  
-- Tela de Produtos Cadastrados  
-- Tela de Mensagens  
+- Tela de Pagamento 
 - Tela de Avaliação  
-- Tela de Cancelamento  
 
 
 ## Camada de Lógica de Negócio:
