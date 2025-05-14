@@ -808,40 +808,6 @@ Tem como função processar as regras de negócio da aplicação necessárias pa
 - Camada de Acesso a Dados:
 Gerencia a comunicação com o banco de dados ou outros sistemas de armazenamento. Executa operações como SELECT, INSERT, UPDATE e DELETE. Sua principal responsabilidade é abstrair o acesso aos dados, permitindo que a lógica de negócio não dependa diretamente da forma como os dados são armazenados ou recuperados.
 
-Camada de Apresentação: (Olhar nossas interfaces)
-Tela de Cadastro
-Tela de Login
-Tela do Carrinho
-Tela de Pagamento(sera que podemos juntar carrinho com pagamento?)
-Tela Historico de Compras
-Tela Listagem de Produtos (exibir os produtos)
-Tela de Mudança de Conta
-Tela de Minhas Vendas
-Tela de Perfil do Usuário
-Tela de Recuperação de senha
-Tela de Cadastro de Produto
-Tela de Produtos Cadastrados
-Tela de Mensagens
-Tela de Avaliação
-Tela de Canceleamento
-
-
-Camada de Lógica de Negócio:(Podemos olhar as nossas  regras de negocio)
-Validação de login e senha
-Regras de cadastro de produtos
-Cálculo de preço e frete
-Regras de faturamento e cancelamento
-Verificação de permissões na mudança de conta
-Registro e exibição de avaliações
-
-
-Camada de Acesso a Dados:
-Tabela de Usuários
-Tabela de Produtos
-Tabela de Pedidos
-Tabela de Avaliações
-Tabela de Transações
-
 
 # Ilustração geral
 ```mermaid
@@ -905,6 +871,43 @@ flowchart TD
     class B1,B2,B3,B4,B5,B6 negocio;
     class C1,C2,C3,C4,C5 dados;
 ```
+
+## Camada de Apresentação:
+
+- Tela de Cadastro  
+- Tela de Login  
+- Tela do Carrinho  
+- Tela de Pagamento (será que podemos juntar carrinho com pagamento?)  
+- Tela Histórico de Compras  
+- Tela Listagem de Produtos (exibir os produtos)  
+- Tela de Mudança de Conta  
+- Tela de Minhas Vendas  
+- Tela de Perfil do Usuário  
+- Tela de Recuperação de Senha  
+- Tela de Cadastro de Produto  
+- Tela de Produtos Cadastrados  
+- Tela de Mensagens  
+- Tela de Avaliação  
+- Tela de Cancelamento  
+
+
+## Camada de Lógica de Negócio:
+
+- Validação de login e senha  
+- Regras de cadastro de produtos  
+- Cálculo de preço e frete  
+- Regras de faturamento e cancelamento  
+- Verificação de permissões na mudança de conta  
+- Registro e exibição de avaliações  
+
+
+## Camada de Acesso a Dados:
+
+- Tabela de Usuários  
+- Tabela de Produtos  
+- Tabela de Pedidos  
+- Tabela de Avaliações  
+- Tabela de Transações  
 
 
 # Requisitos Não Funcionais
