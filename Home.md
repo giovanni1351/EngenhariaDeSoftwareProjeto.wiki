@@ -784,28 +784,29 @@ Representa as avaliações feitas pelos compradores sobre os produtos adquiridos
 
 # Objetivo do Documento:
 
-Este projeto tem como objetivo principal definir e documentar a arquitetura de software de um sistema, por meio da escolha e justificativa de padrões arquiteturais adequados à sua proposta. Busca-se organizar de forma estruturada os componentes do sistema, identificando suas camadas, serviços e relacionamentos, a fim de garantir uma arquitetura coesa, escalável e de fácil manutenção. Além disso, o documento visa detalhar os requisitos não funcionais que influenciaram as decisões arquiteturais, como desempenho, segurança, manutenibilidade e interoperabilidade, assegurando que a solução atenda às necessidades técnicas e de negócio de forma eficiente.
+Este documento tem como objetivo documentar e também apresentar a definição e o detalhamento da arquitetura adotada para o desenvolvimento do projeto com foco em atender as espectativas 
+e regras de negócio definidas
+Além disso, inclui um diagrama representativo da arquitetura proposta e a análise dos Requisitos Não Funcionais que influenciaram diretamente na escolha da solução arquitetural.
 
 
 # Escolha de Padrões Arquiteturais:
 
-A arquitetura escolhida foi Arquitetura em Camadas (3 camdadas), sendo elas apresentação, lógica de negócio e acesso a dados. Essa estrutura facilita a organização do sistema, separando responsabilidades e promovendo um desenvolvimento mais limpo e sustentável. 
-Entre as principais vantagens dessa abordagem estão: facilidade de manutenção, possibilidade de substituir ou atualizar uma camada sem afetar as demais, desenvolvimento paralelo entre equipes e maior organização do código.
+A arquitetura escolhida para o projeto é uma combinação entre a arquitetura Cliente-Servidor, o padrão MVC e a arquitetura em 3 Camadas. Nesse modelo, a estrutura mais externa segue o padrão Cliente-Servidor, em que o cliente é responsável por realizar requisições e consumir os serviços disponibilizados pelo servidor.
 
+No lado do servidor, aplicamos a arquitetura em 3 Camadas juntamente com o padrão MVC, organizando a aplicação em camadas de apresentação, lógica de negócio e acesso a dados. Essa abordagem permite encapsular toda a lógica operacional, regras de negócio e manipulação de dados no servidor, mantendo o cliente como um componente leve e focado apenas na solicitação e no consumo dos serviços.
 
 # Projeto de Arquitetura:
 
 Descrição das camadas e seus componentes:
 
 - Camada de Apresentação:
-Responsável pela interação com o usuário, tratando a entrada e a saída de dados. Engloba interfaces gráficas (como páginas web ou aplicativos móveis), sendo encarregada de exibir informações e capturar ações do usuário, como cliques e preenchimento de formulários.
+Responsável pela interação com o usuário, tratando a entrada e a saída de dados, sendo encarregada de exibir informações e capturar ações do usuário, como preenchimento de formulários e solicitações de compra na nossa plataforma.
 
 - Camada de Lógica de Negócio:
-Tem como função processar as regras de negócio da aplicação. É responsável por decisões como validar dados, verificar se um usuário já existe antes do cadastro. Atua como intermediária entre a apresentação e os dados, centralizando a lógica da aplicação.
+Tem como função processar as regras de negócio da aplicação necessárias para atender as solicitações do cliente de forma segura, rápida e eficiente 
 
 - Camada de Acesso a Dados:
 Gerencia a comunicação com o banco de dados ou outros sistemas de armazenamento. Executa operações como SELECT, INSERT, UPDATE e DELETE. Sua principal responsabilidade é abstrair o acesso aos dados, permitindo que a lógica de negócio não dependa diretamente da forma como os dados são armazenados ou recuperados.
-
 
 Camada de Apresentação: (Olhar nossas interfaces)
 Tela de Cadastro
